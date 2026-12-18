@@ -1,0 +1,14 @@
+# Flutter / Dart build outputs
+.dart_tool/
+.packages
+build/
+pubspec.lock
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
