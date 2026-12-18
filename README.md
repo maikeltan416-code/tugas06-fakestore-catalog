@@ -32,28 +32,3 @@ tugas_individual06_fakestore_catalog/
     └── product_app_test.dart
 ```
 
-## Cara Menjalankan Proyek
-1. Buat proyek Flutter baru (agar folder platform `android/` sesuai versi Flutter lokal):
-   ```bash
-   flutter create --org com.kampus.trpl tugas06_fakestore
-   ```
-2. Salin seluruh folder `lib/`, `test/`, serta file `pubspec.yaml` dan `analysis_options.yaml` dari arsip ZIP ini ke dalam folder `tugas06_fakestore` (timpa berkas bawaan).
-3. Pasang dependensi, periksa lint, dan jalankan unit test:
-   ```bash
-   cd tugas06_fakestore
-   flutter pub get
-   flutter analyze
-   flutter test
-   ```
-4. Jalankan ke perangkat Android fisik (USB Debugging) atau emulator:
-   ```bash
-   flutter run
-   ```
-
-## Skenario Pengujian & Video Demo (Maks. 10 Menit)
-1. Tunjukkan katalog produk termuat dari `GET /products` ke `GridView.builder` 2 kolom.
-2. Coba filter kategori: `All`, `Electronics`, `Jewelery`, `Men's Clothing`, `Women's Clothing`, serta lakukan **Pull-to-Refresh**.
-3. Ketuk salah satu kartu produk untuk membuka halaman **Detail Produk** (deskripsi lengkap, harga, rating, kategori).
-4. Tampilkan log **Interceptor** pada Debug Console (`[HTTP REQUEST]`, `X-App-Version: 1.0.0`, `[HTTP RESPONSE]`, kode status HTTP, waktu ms).
-5. Aktifkan **Airplane Mode** -> tarik refresh / ganti kategori -> tampil layar **Koneksi Terputus** -> matikan Airplane Mode -> tekan **Coba Lagi** hingga produk kembali muncul.
-6. (Opsional) Ketuk ikon `error_outline` di kanan atas AppBar untuk mensimulasikan **HTTP 404**, lalu tekan **Coba Lagi**.
